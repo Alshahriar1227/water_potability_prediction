@@ -5,7 +5,7 @@ import pickle
 
 #load the model
 
-with open(r'E:\maching learning project\water_potability\water_potability.pkl', 'rb') as file:
+with open('water_potability.pkl', 'rb') as file:
 
     model = pickle.load(file)
 
@@ -36,4 +36,4 @@ app=gr.Interface(
 )
 
 
-app.launch(share=True)
+app.launch()
